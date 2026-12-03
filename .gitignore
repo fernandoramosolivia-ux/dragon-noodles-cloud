@@ -1,0 +1,12 @@
+.env
+node_modules/
+*.csv
+*.sql.bak
+events.txt
+__pycache__/
+
+backups/
+
+compose.yaml.bak
+
+!evidencias/Prueba_Tolerancia_Fallos.csv

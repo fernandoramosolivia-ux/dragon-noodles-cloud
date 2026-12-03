@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 5s
+scrape_configs:
+  - job_name: pedidos
+    dns_sd_configs:
+      - names: [pedidos]
+        type: A
+        port: 3000
+        refresh_interval: 5s
+  - job_name: cocina
+    static_configs:
+      - targets: ['cocina:3000']
